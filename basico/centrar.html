@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+        /* .container{
+            display: flex;
+            background-color: papayawhip;
+            width: 500px;
+            height: 500px;
+            justify-content: center;
+            align-items: center;
+        }
+        .item{
+            width: 30px;
+            height: 30px;
+            background-color: purple;
+        }
+        .container .item:nth-child(2n +1){
+            background-color: aquamarine;
+        } */
+        
+        .container{
+            display: grid;
+            width: 400px;
+            height: 400px;
+            background-color: papayawhip;
+            grid-template-columns: 1fr 1fr 1fr 1fr;
+            grid-template-rows: 1fr 1fr 1fr 1fr;
+
+        }
+        .item{
+            background-color: pink;
+
+        }
+        .container  .item:nth-child(1){
+            grid-column:2/3;
+            grid-row:2/3;
+        }
+    </style>
+</head>
+<body>
+   <div class="container">
+    <div class="item"></div>
+    <div class="item"></div>
+    <div class="item"></div>
+    <div class="item"></div>
+   </div>
+</body>
+</html>

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lista con localStorage</title>
+  <style>
+    li {
+      margin: 5px 0;
+    }
+    button {
+      margin-left: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <div>
+    <form>
+      <input class="input" type="text" placeholder="Escribe algo">
+      <button type="button" class="btn" onclick="enviar()">Enviar</button>
+    </form>
+  </div>
+
+  <div>
+    <ul></ul>
+  </div>
+
+  <script>
+    // cargar datos al iniciar
+    window.onload = function () {
+      const datos = JSON.parse(localStorage.getItem("lista")) || [];
+      datos.forEach(texto => crearItem(texto));
+    };
+
+    function enviar() {
+      const input = document.getElementsByClassName("input")[0];
+      const texto = input.value.trim();
+
+      if (texto === "") return;
+
+      crearItem(texto);
+      guardar();
+
+      input.value = "";
+    }
+
+    function crearItem(texto) {
+      const ul = document.querySelector("ul");
+      const li = document.createElement("li");
+      li.textContent = texto;
+
+      const btnDelete = document.createElement("button");
+      btnDelete.textContent = "❌";
+
+      btnDelete.onclick = function () {
+        li.remove();
+        guardar();
+      };
+
+      li.appendChild(btnDelete);
+      ul.appendChild(li);
+    }
+
+    function guardar() {
+      const items = [];
+      document.querySelectorAll("li").forEach(li => {
+        items.push(li.firstChild.textContent);
+      });
+      localStorage.setItem("lista", JSON.stringify(items));
+    }
+  </script>
+
+</body>
+</html>

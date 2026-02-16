@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyecto Bootstrap</title>
+
+
+    <link rel="stylesheet" href="../node_modules/bootstrap/dist/css/bootstrap.min.css">
+</head>
+
+<body>
+
+    <div class="container-fluid">
+        <div class="row">
+
+
+            <nav class="col-md-3 col-lg-2 bg-dark vh-100">
+                <div class="p-3">
+                    <h4 class="text-white">Menú</h4>
+                    <ul class="nav flex-column">
+                        <li class="nav-item">
+                            <a class="nav-link text-white" href="#inicio">Inicio</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-white" href="#registro">Registro</a>
+                        </li>
+                    </ul>
+                </div>
+            </nav>
+
+
+            <main class="col-md-9 col-lg-10 px-4">
+
+
+                <section id="inicio" class="min-vh-100 bg-dark text-white py-4">
+                    <div class="container">
+
+                        <h1 class="text-primary text-center mb-5">
+                            ¡Bienvenido!
+                        </h1>
+                        <h2 class="text-primary text-center mb-2">Trabajo de bootstrap</h2>
+
+
+                        <div class="row row-cols-1 row-cols-md-3 g-4 mb-5">
+
+                            <div class="col">
+                                <div class="card h-100">
+                                    <img src="https://picsum.photos/500/250?random=1" class="card-img-top" alt="Card 1">
+                                    <div class="card-body">
+                                        <h5 class="card-title">Card 1</h5>
+                                        <p class="card-text">
+                                            Lorem, ipsum dolor.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col">
+                                <div class="card h-100">
+                                    <img src="https://picsum.photos/500/250?random=2" class="card-img-top" alt="Card 2">
+                                    <div class="card-body">
+                                        <h5 class="card-title">Card 2</h5>
+                                        <p class="card-text">
+                                            Lorem, ipsum dolor.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col">
+                                <div class="card h-100">
+                                    <img src="https://picsum.photos/500/250?random=3" class="card-img-top" alt="Card 3">
+                                    <div class="card-body">
+                                        <h5 class="card-title">Card 3</h5>
+                                        <p class="card-text">
+                                            Lorem, ipsum dolor.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+
+
+                        <div id="carouselExampleAutoplaying" class="carousel slide mb-5" data-bs-ride="carousel">
+                            <div class="carousel-inner">
+
+                                <div class="carousel-item active">
+                                    <img src="https://picsum.photos/800/500" class="d-block w-50 mx-auto" alt="Slide 1">
+                                </div>
+
+                                <div class="carousel-item">
+                                    <img src="https://picsum.photos/800/500" class="d-block w-50 mx-auto" alt="Slide 2">
+                                </div>
+
+                                <div class="carousel-item">
+                                    <img src="https://picsum.photos/800/500" class="d-block w-50 mx-auto" alt="Slide 3">
+                                </div>
+
+                            </div>
+
+                            <button class="carousel-control-prev" type="button"
+                                data-bs-target="#carouselExampleAutoplaying" data-bs-slide="prev">
+                                <span class="carousel-control-prev-icon"></span>
+                            </button>
+
+                            <button class="carousel-control-next" type="button"
+                                data-bs-target="#carouselExampleAutoplaying" data-bs-slide="next">
+                                <span class="carousel-control-next-icon"></span>
+                            </button>
+                        </div>
+
+                    </div>
+                </section>
+
+
+
+
+            </main>
+        </div>
+    </div>
+    <div class="container-fluid">
+        <section id="registro" class="vh-100 d-flex justify-content-center align-items-center">
+            <div class="container">
+
+                <h2 class="mb-4 text-center">Registro de Datos Personales</h2>
+
+                <div class="row justify-content-center">
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <form>
+
+                            <div class="mb-3">
+                                <label class="form-label">Nombre</label>
+                                <input type="text" class="form-control" placeholder="Ingrese su nombre">
+                            </div>
+
+                            <div class="mb-3">
+                                <label class="form-label">Apellido</label>
+                                <input type="text" class="form-control" placeholder="Ingrese su apellido">
+                            </div>
+
+                            <div class="mb-3">
+                                <label class="form-label">Correo electrónico</label>
+                                <input type="email" class="form-control" placeholder="correo@ejemplo.com">
+                            </div>
+
+                            <div class="mb-3">
+                                <label class="form-label">Teléfono</label>
+                                <input type="tel" class="form-control" placeholder="Ingrese su teléfono">
+                            </div>
+
+                            <div class="mb-3">
+                                <label class="form-label">Contraseña</label>
+                                <input type="password" class="form-control">
+                            </div>
+
+                            <div class="d-flex justify-content-between">
+                                <button type="submit" class="btn btn-primary">Registrar</button>
+                                <button type="reset" class="btn btn-secondary">Cancelar</button>
+                            </div>
+
+                        </form>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </div>
+    
+
+    <script src="../node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
